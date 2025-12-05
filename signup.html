@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sociala Sign Up</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-body">
+  <!-- Top logo bar -->
+  <header class="topbar topbar-auth">
+    <div class="topbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚡</div>
+        <span>Sociala</span>
+      </a>
+
+      <div class="topbar-links">
+        <a href="login.html">Already have an account?</a>
+        <a href="login.html" class="btn-outline">Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main auth content -->
+  <main class="auth-wrapper">
+    <section class="auth-card">
+      <!-- Left description -->
+      <div class="auth-info">
+        <div>
+          <h2>Create your Sociala account</h2>
+          <p>
+            Join a community of learners, builders and professionals. Share your
+            wins, ask questions, and stay inspired every day.
+          </p>
+
+          <ul class="auth-list">
+            <li>
+              <span class="bullet">✅</span>
+              <span>Clean timeline that focuses on what your friends share.</span>
+            </li>
+            <li>
+              <span class="bullet">✅</span>
+              <span>Groups around tech careers, business and personal growth.</span>
+            </li>
+            <li>
+              <span class="bullet">✅</span>
+              <span>Easy tools to post updates, photos and learning milestones.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="auth-badges">
+          <span class="auth-badge">No noisy ads</span>
+          <span class="auth-badge">Built for creators</span>
+          <span class="auth-badge">Safe for community</span>
+        </div>
+      </div>
+
+      <!-- Right signup form -->
+      <div class="auth-form">
+        <div class="auth-form-header">
+          <h1>Sign up</h1>
+          <p>Fill in your details to get started</p>
+        </div>
+
+        <form action="index.html" method="post">
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="first-name">First name</label>
+              <input
+                type="text"
+                id="first-name"
+                name="first_name"
+                placeholder="Wale"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last name</label>
+              <input
+                type="text"
+                id="last-name"
+                name="last_name"
+                placeholder="Olajumoke"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-username">Username</label>
+            <input
+              type="text"
+              id="signup-username"
+              name="username"
+              placeholder="wale.dev"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email">Email address</label>
+            <input
+              type="email"
+              id="signup-email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-group">
+              <label for="signup-password">Password</label>
+              <input
+                type="password"
+                id="signup-password"
+                name="password"
+                placeholder="Create a password"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="signup-password-confirm">Confirm password</label>
+              <input
+                type="password"
+                id="signup-password-confirm"
+                name="password_confirm"
+                placeholder="Repeat password"
+                required
+              />
+            </div>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" name="terms" required />
+            <span>
+              I agree to the
+              <a href="#" style="color: #bfdbfe;">Terms of Service</a>
+              and
+              <a href="#" style="color: #bfdbfe;">Privacy Policy</a>.
+            </span>
+          </label>
+
+          <button type="submit" class="btn-primary">Create account</button>
+
+          <div class="auth-footer-text">
+            Already have an account?
+            <a href="login.html">Log in</a>
+          </div>
+
+          <div class="social-login">
+            <span style="text-align: center; color: var(--text-muted);">
+              Or sign up with
+            </span>
+            <button type="button" class="social-login-btn">
+              <span class="icon">G</span>
+              <span>Sign up with Google</span>
+            </button>
+            <button type="button" class="social-login-btn">
+              <span class="icon">f</span>
+              <span>Sign up with Facebook</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

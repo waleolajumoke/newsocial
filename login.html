@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sociala Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="auth-body">
+  <!-- Top logo bar -->
+  <header class="topbar topbar-auth">
+    <div class="topbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚡</div>
+        <span>Sociala</span>
+      </a>
+
+      <div class="topbar-links">
+        <a href="signup.html">Create account</a>
+        <a href="signup.html" class="btn-primary">Get started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main auth content -->
+  <main class="auth-wrapper">
+    <section class="auth-card">
+      <!-- Left description -->
+      <div class="auth-info">
+        <div>
+          <h2>Welcome back to Sociala</h2>
+          <p>
+            Connect with friends, follow people that inspire you and share your
+            journey as you grow in tech, business, and everyday life.
+          </p>
+
+          <div class="auth-highlight">
+            <span class="icon">👥</span>
+            <div>
+              <strong>Join communities</strong><br />
+              <span style="font-size: 12px;">
+                Learn, share and grow with people that have similar interests.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="auth-badges">
+          <span class="auth-badge">Zero distraction feed</span>
+          <span class="auth-badge">Designed for learners</span>
+          <span class="auth-badge">Built for community</span>
+        </div>
+      </div>
+
+      <!-- Right form -->
+      <div class="auth-form">
+        <div class="auth-form-header">
+          <h1>Log in</h1>
+          <p>Enter your details to continue</p>
+        </div>
+
+        <form action="index.html" method="post">
+          <div class="form-group">
+            <label for="login-email">Email or username</label>
+            <input
+              type="text"
+              id="login-email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input
+              type="password"
+              id="login-password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox-row">
+              <input type="checkbox" name="remember" />
+              <span>Remember me</span>
+            </label>
+            <a href="#">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary">Log in</button>
+
+          <div class="auth-footer-text">
+            Do not have an account yet?
+            <a href="signup.html">Sign up</a>
+          </div>
+
+          <div class="social-login">
+            <span style="text-align: center; color: var(--text-muted);">
+              Or continue with
+            </span>
+            <button type="button" class="social-login-btn">
+              <span class="icon">G</span>
+              <span>Continue with Google</span>
+            </button>
+            <button type="button" class="social-login-btn">
+              <span class="icon">f</span>
+              <span>Continue with Facebook</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

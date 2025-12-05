@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sociala Profile</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚡</div>
+        <span>Sociala</span>
+      </a>
+
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search Sociala" />
+        <div class="profile-mini">WO</div>
+      </div>
+
+      <div class="topbar-actions">
+        <a class="topbar-dot" href="index.html">🏠</a>
+        <div class="topbar-dot">🔔</div>
+        <div class="topbar-dot">💬</div>
+        <a href="profile.html" class="topbar-avatar">W</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <!-- Profile header -->
+    <section class="profile-header">
+      <div class="profile-banner"></div>
+
+      <div class="profile-main">
+        <div class="profile-avatar">W</div>
+
+        <div class="profile-info">
+          <div class="profile-name">Wale Olajumoke</div>
+          <div class="profile-handle">@wale.dev</div>
+
+          <div class="profile-stats">
+            <span><strong>124</strong> Posts</span>
+            <span><strong>3,548</strong> Followers</span>
+            <span><strong>212</strong> Following</span>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="btn-follow">Follow</button>
+          <button class="btn-unfollow">Unfollow</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main layout: left bio / center posts / right followers -->
+    <section class="layout">
+      <!-- Left sidebar -->
+      <aside class="sidebar-left">
+        <div class="sidebar-section">
+          <div class="sidebar-title">About</div>
+          <p class="profile-bio">
+            Founder at Tech365. I help people learn practical tech skills and
+            build careers in software engineering, DevOps, data and artificial intelligence.
+          </p>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="sidebar-title">Location</div>
+          <p class="profile-location">
+            <span class="icon">📍</span>
+            <span>Lagos, Nigeria</span>
+          </p>
+        </div>
+      </aside>
+
+      <!-- Center posts -->
+      <section class="feed">
+        <!-- Post form -->
+        <article class="card">
+          <div class="create-post-header">
+            <div class="avatar-small">W</div>
+            <div>
+              <strong>Create a post</strong>
+              <span>Share an update with your followers</span>
+            </div>
+          </div>
+
+          <form class="create-post-form" action="#" method="post" enctype="multipart/form-data">
+            <textarea
+              name="content"
+              placeholder="What are you working on today?"
+            ></textarea>
+
+            <div class="create-post-footer">
+              <div class="post-actions">
+                <label>
+                  📷
+                  <span>Photo or video</span>
+                  <input type="file" name="image" accept="image/*" />
+                </label>
+                <label>
+                  😊
+                  <span>Feeling</span>
+                  <input type="file" disabled />
+                </label>
+              </div>
+
+              <button type="submit" class="btn-primary">Post</button>
+            </div>
+          </form>
+        </article>
+
+        <!-- Example post -->
+        <article class="card post">
+          <header class="post-header">
+            <div class="post-user">
+              <div class="avatar-small">W</div>
+              <div class="post-user-info">
+                <strong>Wale Olajumoke</strong>
+                <span>2 hours ago · Public</span>
+              </div>
+            </div>
+            <div class="post-menu">⋯</div>
+          </header>
+
+          <div class="post-body">
+            Just finished a live session on how beginners can move from tutorial
+            watching to building real projects. The energy from the community
+            was amazing.
+          </div>
+
+          <div class="post-image">
+            <img
+              src="https://images.pexels.com/photos/1181396/pexels-photo-1181396.jpeg"
+              alt="Training session"
+            />
+          </div>
+
+          <div class="post-stats">
+            <span>❤️ 1.2K likes</span>
+            <span>34 comments · 7 shares</span>
+          </div>
+
+          <div class="post-actions-row">
+            <button type="button">
+              <span class="icon">👍</span>
+              <span>Like</span>
+            </button>
+            <button type="button">
+              <span class="icon">💬</span>
+              <span>Comment</span>
+            </button>
+            <button type="button">
+              <span class="icon">↗</span>
+              <span>Share</span>
+            </button>
+          </div>
+
+          <section class="comments">
+            <div class="comment">
+              <div class="comment-avatar">T</div>
+              <div class="comment-body">
+                <strong>Tomi</strong>
+                <p>
+                  That session changed how I think about practice. Thank you.
+                </p>
+                <div class="comment-meta">1 hour ago · Like</div>
+              </div>
+            </div>
+
+            <form class="comment-form" action="#" method="post">
+              <input
+                type="text"
+                name="comment"
+                placeholder="Write a comment..."
+              />
+              <button type="submit">Post</button>
+            </form>
+          </section>
+        </article>
+      </section>
+
+      <!-- Right sidebar followers -->
+      <aside class="sidebar-right">
+        <div class="sidebar-right-header">
+          <h3>Followers</h3>
+          <a href="#">See all</a>
+        </div>
+
+        <div class="followers-list">
+          <div class="follower">
+            <div class="follower-info">
+              <div class="follower-avatar">AD</div>
+              <div class="follower-meta">
+                <span class="name">Anthony Daugloi</span>
+                <span class="small">Product designer</span>
+              </div>
+            </div>
+            <button class="btn-follow-mini">Follow</button>
+          </div>
+
+          <div class="follower">
+            <div class="follower-info">
+              <div class="follower-avatar">DA</div>
+              <div class="follower-meta">
+                <span class="name">David Agfree</span>
+                <span class="small">Backend engineer</span>
+              </div>
+            </div>
+            <button class="btn-unfollow-mini">Unfollow</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
